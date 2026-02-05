@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.daytona.io)",
+      "Bash(daytona ssh:*)",
+      "Bash(daytona exec openclaw:*)"
+    ]
+  }
+}

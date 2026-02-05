@@ -27,6 +27,11 @@ Excellent! Setup complete. Here's a summary:
   # Check gateway logs
   daytona sandbox exec openclaw "cat /tmp/gateway.log"
 
+ # Select gateway from options
+    openclaw config set gateway.bind loopback
+  # Full Manual 
+    openclaw config --section gateway
+
   # Get a new preview URL (when expired)
   daytona preview-url openclaw --port 18789
 
